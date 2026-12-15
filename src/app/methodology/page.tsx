@@ -165,8 +165,8 @@ export default function MethodologyPage() {
               <strong>How we keep data current:</strong> Once per month I review the
               IRS tax‑table updates, FDIC interest‑rate notices, CFPB regulation
               amendments, and Federal Reserve policy statements. If a rate has changed,
-              the affected calculators are updated within 48 hours and the "Last
-              checked" date on the page is refreshed.
+              the affected calculators are updated within 48 hours and the &quot;Last
+              checked&quot; date on the page is refreshed.
             </p>
             <p className="mt-4 leading-relaxed text-text-secondary">
               <strong>Disclaimer:</strong> All rates and limits are estimates based on
@@ -186,7 +186,7 @@ export default function MethodologyPage() {
             <p className="leading-relaxed text-text-secondary">
               No system is perfect. If a calculator returns an incorrect result, a
               formula is updated, or a rate changes, we publish the correction
-              immediately with an updated "Last reviewed" date so readers know
+              immediately with an updated &quot;Last reviewed&quot; date so readers know
               what changed and when.
             </p>
             <p className="mt-3 leading-relaxed text-text-secondary">
@@ -205,12 +205,12 @@ export default function MethodologyPage() {
               </li>
               <li>
                 I add a visible correction note at the top of the calculator page:
-                "Corrected on [date]: [brief description of the fix]. The previous
-                result was [old value]."
+                &quot;Corrected on [date]: [brief description of the fix]. The previous
+                result was [old value].&quot;
               </li>
               <li>
                 I email a summary to anyone who subscribes to our newsletter (if
-                applicable) and update the "Last reviewed" date on the Methodology
+                applicable) and update the &quot;Last reviewed&quot; date on the Methodology
                 and affected calculator pages.
               </li>
             </ol>

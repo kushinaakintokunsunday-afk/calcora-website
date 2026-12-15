@@ -9,6 +9,7 @@ const FOOTER_TOOLS = CALCULATORS.map((calc) => ({
 const FOOTER_PAGES = [
   { href: "/about/", label: "About" },
   { href: "/methodology/", label: "Methodology" },
+  { href: "/editorial-policy/", label: "Editorial Policy" },
   { href: "/contact/", label: "Contact" },
   { href: "/privacy-policy/", label: "Privacy Policy" },
   { href: "/terms/", label: "Terms of Service" },
@@ -39,6 +40,11 @@ export function Footer() {
               Calculators
             </h3>
             <ul className="space-y-2">
+              <li>
+                <Link href="/calculators/" className="text-sm font-semibold hover:text-white transition-colors">
+                  All Calculators
+                </Link>
+              </li>
               {FOOTER_TOOLS.map((item) => (
                 <li key={item.href}>
                   <Link
