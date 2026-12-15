@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   description:
     "Free online calculators for mortgage, EMI, compound interest, inflation, BMI, calories, retirement, and more. Fast, accurate, and easy to use.",
   alternates: {
-    canonical: "https://calcora.website",
+    canonical: "https://calcora.website/",
   },
 };
 
@@ -77,9 +77,9 @@ export default function Home() {
                   <path strokeLinecap="round" strokeLinejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z" />
                 </svg>
               </div>
-              <h3 className="text-lg font-semibold text-navy mb-2">100% Private</h3>
+              <h3 className="text-lg font-semibold text-navy mb-2">Data Privacy</h3>
               <p className="text-sm text-text-secondary">
-                Your financial data never leaves your device. Everything runs locally.
+                Calculations are processed entirely within your browser — no calculator inputs are stored or transmitted. For information about our website analytics, advertising cookies, and hosting data practices, please review our Privacy Policy.
               </p>
             </div>
             <div className="text-center">
