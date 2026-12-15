@@ -119,4 +119,54 @@ export const BLOG_POSTS = [
     tool: "/auto-loan-calculator/",
     toolLabel: "Auto Loan Calculator",
   },
+  {
+    title: "Renting vs Buying a Home: A Decision Guide With Real Numbers",
+    slug: "rent-vs-buy-decision-guide",
+    excerpt:
+      "Compare unrecoverable costs — interest, taxes, upkeep, appreciation and opportunity cost — over your horizon, and see when the answer flips.",
+    date: "2026-12-15",
+    readTime: "6 min read",
+    tool: "/rent-vs-buy-calculator/",
+    toolLabel: "Rent vs Buy Calculator",
+  },
+  {
+    title: "How Much Down Payment Do I Need? 3%, 10% or 20% Explained",
+    slug: "how-much-down-payment-do-i-need",
+    excerpt:
+      "Minimums by loan type, what each level costs on a real home, plus the PMI math and closing costs buyers forget to budget.",
+    date: "2026-12-15",
+    readTime: "6 min read",
+    tool: "/down-payment-calculator/",
+    toolLabel: "Down Payment Calculator",
+  },
+  {
+    title: "HELOC vs Home Equity Loan: Which Costs Less?",
+    slug: "heloc-vs-home-equity-loan",
+    excerpt:
+      "Interest only on what you draw vs a fixed lump sum: compare total costs with real numbers before you borrow against your home.",
+    date: "2026-12-15",
+    readTime: "6 min read",
+    tool: "/heloc-calculator/",
+    toolLabel: "HELOC Calculator",
+  },
+  {
+    title: "When to Claim Social Security: 62 vs 67 vs 70",
+    slug: "when-to-claim-social-security",
+    excerpt:
+      "Claiming at 62 cuts benefits about 30%; waiting to 70 adds 24%. See break-even ages, survivor effects and how to decide.",
+    date: "2026-12-15",
+    readTime: "6 min read",
+    tool: "/social-security-calculator/",
+    toolLabel: "Social Security Calculator",
+  },
+  {
+    title: "What Is PMI and How to Remove It (With the Math)",
+    slug: "what-is-pmi-and-how-to-remove-it",
+    excerpt:
+      "PMI costs $100+ a month on low-down-payment loans. Learn what it is, what it costs, and the fastest legitimate ways to drop it.",
+    date: "2026-12-15",
+    readTime: "6 min read",
+    tool: "/down-payment-calculator/",
+    toolLabel: "Down Payment Calculator",
+  },
 ];
